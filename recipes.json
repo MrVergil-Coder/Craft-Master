@@ -1,0 +1,716 @@
+[
+  {
+    "name": "Crafting Table",
+    "category": "utility",
+    "description": "Used to craft advanced items.",
+    "resultImage": "images/crafting_table.png",
+    "grid": [
+      "images/oak_planks.png",
+      "images/oak_planks.png",
+      "",
+      "images/oak_planks.png",
+      "images/oak_planks.png",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "Stick",
+    "category": "utility",
+    "description": "Basic crafting ingredient.",
+    "resultImage": "images/stick.png",
+    "grid": [
+      "",
+      "images/oak_planks.png",
+      "",
+      "",
+      "images/oak_planks.png",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "Torch",
+    "category": "utility",
+    "description": "Provides light.",
+    "resultImage": "images/torch.png",
+    "grid": [
+      "",
+      "images/coal.png",
+      "",
+      "",
+      "images/stick.png",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "Chest",
+    "category": "blocks",
+    "description": "Stores items.",
+    "resultImage": "images/chest.png",
+    "grid": [
+      "images/oak_planks.png",
+      "images/oak_planks.png",
+      "images/oak_planks.png",
+      "images/oak_planks.png",
+      "",
+      "images/oak_planks.png",
+      "images/oak_planks.png",
+      "images/oak_planks.png",
+      "images/oak_planks.png"
+    ]
+  },
+  {
+    "name": "Furnace",
+    "category": "utility",
+    "description": "Smelts ores and food.",
+    "resultImage": "images/furnace.png",
+    "grid": [
+      "images/cobblestone.png",
+      "images/cobblestone.png",
+      "images/cobblestone.png",
+      "images/cobblestone.png",
+      "",
+      "images/cobblestone.png",
+      "images/cobblestone.png",
+      "images/cobblestone.png",
+      "images/cobblestone.png"
+    ]
+  },
+  {
+    "name": "Wooden Pickaxe",
+    "category": "tools",
+    "description": "Basic mining tool.",
+    "resultImage": "images/wooden_pickaxe.png",
+    "grid": [
+      "images/oak_planks.png",
+      "images/oak_planks.png",
+      "images/oak_planks.png",
+      "",
+      "images/stick.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Wooden Axe",
+    "category": "tools",
+    "description": "Basic chopping tool.",
+    "resultImage": "images/wooden_axe.png",
+    "grid": [
+      "images/oak_planks.png",
+      "images/oak_planks.png",
+      "",
+      "images/oak_planks.png",
+      "images/stick.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Wooden Shovel",
+    "category": "tools",
+    "description": "Basic digging tool.",
+    "resultImage": "images/wooden_shovel.png",
+    "grid": [
+      "",
+      "images/oak_planks.png",
+      "",
+      "",
+      "images/stick.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Wooden Hoe",
+    "category": "tools",
+    "description": "Used for farming.",
+    "resultImage": "images/wooden_hoe.png",
+    "grid": [
+      "images/oak_planks.png",
+      "images/oak_planks.png",
+      "",
+      "",
+      "images/stick.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Wooden Sword",
+    "category": "weapons",
+    "description": "Basic melee weapon.",
+    "resultImage": "images/wooden_sword.png",
+    "grid": [
+      "",
+      "images/oak_planks.png",
+      "",
+      "",
+      "images/oak_planks.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+    {
+    "name": "Stone Pickaxe",
+    "category": "tools",
+    "description": "Used to mine iron ore.",
+    "resultImage": "images/stone_pickaxe.png",
+    "grid": [
+      "images/cobblestone.png",
+      "images/cobblestone.png",
+      "images/cobblestone.png",
+      "",
+      "images/stick.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Stone Axe",
+    "category": "tools",
+    "description": "Used to chop wood faster.",
+    "resultImage": "images/stone_axe.png",
+    "grid": [
+      "images/cobblestone.png",
+      "images/cobblestone.png",
+      "",
+      "images/cobblestone.png",
+      "images/stick.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Stone Shovel",
+    "category": "tools",
+    "description": "Used for digging.",
+    "resultImage": "images/stone_shovel.png",
+    "grid": [
+      "",
+      "images/cobblestone.png",
+      "",
+      "",
+      "images/stick.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Stone Hoe",
+    "category": "tools",
+    "description": "Stone farming tool.",
+    "resultImage": "images/stone_hoe.png",
+    "grid": [
+      "images/cobblestone.png",
+      "images/cobblestone.png",
+      "",
+      "",
+      "images/stick.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Stone Sword",
+    "category": "weapons",
+    "description": "Stone melee weapon.",
+    "resultImage": "images/stone_sword.png",
+    "grid": [
+      "",
+      "images/cobblestone.png",
+      "",
+      "",
+      "images/cobblestone.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Iron Pickaxe",
+    "category": "tools",
+    "description": "Mines diamonds and redstone.",
+    "resultImage": "images/iron_pickaxe.png",
+    "grid": [
+      "images/iron_ingot.png",
+      "images/iron_ingot.png",
+      "images/iron_ingot.png",
+      "",
+      "images/stick.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Iron Axe",
+    "category": "tools",
+    "description": "Iron wood-cutting tool.",
+    "resultImage": "images/iron_axe.png",
+    "grid": [
+      "images/iron_ingot.png",
+      "images/iron_ingot.png",
+      "",
+      "images/iron_ingot.png",
+      "images/stick.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Iron Sword",
+    "category": "weapons",
+    "description": "Strong iron sword.",
+    "resultImage": "images/iron_sword.png",
+    "grid": [
+      "",
+      "images/iron_ingot.png",
+      "",
+      "",
+      "images/iron_ingot.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Iron Shovel",
+    "category": "tools",
+    "description": "Iron digging tool.",
+    "resultImage": "images/iron_shovel.png",
+    "grid": [
+      "",
+      "images/iron_ingot.png",
+      "",
+      "",
+      "images/stick.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Iron Hoe",
+    "category": "tools",
+    "description": "Iron farming tool.",
+    "resultImage": "images/iron_hoe.png",
+    "grid": [
+      "images/iron_ingot.png",
+      "images/iron_ingot.png",
+      "",
+      "",
+      "images/stick.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+    {
+    "name": "Diamond Pickaxe",
+    "category": "tools",
+    "description": "The strongest mining tool.",
+    "resultImage": "images/diamond_pickaxe.png",
+    "grid": [
+      "images/diamond.png",
+      "images/diamond.png",
+      "images/diamond.png",
+      "",
+      "images/stick.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Diamond Axe",
+    "category": "tools",
+    "description": "Powerful axe for chopping wood.",
+    "resultImage": "images/diamond_axe.png",
+    "grid": [
+      "images/diamond.png",
+      "images/diamond.png",
+      "",
+      "images/diamond.png",
+      "images/stick.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Diamond Sword",
+    "category": "weapons",
+    "description": "A powerful melee weapon.",
+    "resultImage": "images/diamond_sword.png",
+    "grid": [
+      "",
+      "images/diamond.png",
+      "",
+      "",
+      "images/diamond.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Diamond Shovel",
+    "category": "tools",
+    "description": "Best tool for digging.",
+    "resultImage": "images/diamond_shovel.png",
+    "grid": [
+      "",
+      "images/diamond.png",
+      "",
+      "",
+      "images/stick.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Diamond Hoe",
+    "category": "tools",
+    "description": "Perfect for farming.",
+    "resultImage": "images/diamond_hoe.png",
+    "grid": [
+      "images/diamond.png",
+      "images/diamond.png",
+      "",
+      "",
+      "images/stick.png",
+      "",
+      "",
+      "images/stick.png",
+      ""
+    ]
+  },
+  {
+    "name": "Bread",
+    "category": "food",
+    "description": "Restores hunger.",
+    "resultImage": "images/bread.png",
+    "grid": [
+      "",
+      "",
+      "",
+      "images/wheat.png",
+      "images/wheat.png",
+      "images/wheat.png",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "Cake",
+    "category": "food",
+    "description": "A delicious cake.",
+    "resultImage": "images/cake.png",
+    "grid": [
+      "images/milk_bucket.png",
+      "images/milk_bucket.png",
+      "images/milk_bucket.png",
+      "images/sugar.png",
+      "images/egg.png",
+      "images/sugar.png",
+      "images/wheat.png",
+      "images/wheat.png",
+      "images/wheat.png"
+    ]
+  },
+  {
+    "name": "Golden Apple",
+    "category": "food",
+    "description": "Provides powerful effects.",
+    "resultImage": "images/golden_apple.png",
+    "grid": [
+      "images/gold_ingot.png",
+      "images/gold_ingot.png",
+      "images/gold_ingot.png",
+      "images/gold_ingot.png",
+      "images/apple.png",
+      "images/gold_ingot.png",
+      "images/gold_ingot.png",
+      "images/gold_ingot.png",
+      "images/gold_ingot.png"
+    ]
+  },
+  {
+    "name": "Compass",
+    "category": "utility",
+    "description": "Points to world spawn.",
+    "resultImage": "images/compass.png",
+    "grid": [
+      "",
+      "images/iron_ingot.png",
+      "",
+      "images/iron_ingot.png",
+      "images/redstone.png",
+      "images/iron_ingot.png",
+      "",
+      "images/iron_ingot.png",
+      ""
+    ]
+  },
+  {
+    "name": "Clock",
+    "category": "utility",
+    "description": "Shows the time of day.",
+    "resultImage": "images/clock.png",
+    "grid": [
+      "",
+      "images/gold_ingot.png",
+      "",
+      "images/gold_ingot.png",
+      "images/redstone.png",
+      "images/gold_ingot.png",
+      "",
+      "images/gold_ingot.png",
+      ""
+    ]
+  },
+    {
+    "name": "Shield",
+    "category": "utility",
+    "description": "Blocks attacks from enemies.",
+    "resultImage": "images/shield.png",
+    "grid": [
+      "images/oak_planks.png",
+      "images/iron_ingot.png",
+      "images/oak_planks.png",
+      "images/oak_planks.png",
+      "images/oak_planks.png",
+      "images/oak_planks.png",
+      "",
+      "images/oak_planks.png",
+      ""
+    ]
+  },
+  {
+    "name": "Bucket",
+    "category": "utility",
+    "description": "Carries water, lava or milk.",
+    "resultImage": "images/bucket.png",
+    "grid": [
+      "images/iron_ingot.png",
+      "",
+      "images/iron_ingot.png",
+      "",
+      "images/iron_ingot.png",
+      "",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "Bow",
+    "category": "weapons",
+    "description": "Long-range weapon.",
+    "resultImage": "images/bow.png",
+    "grid": [
+      "",
+      "images/stick.png",
+      "images/string.png",
+      "images/stick.png",
+      "",
+      "images/string.png",
+      "",
+      "images/stick.png",
+      "images/string.png"
+    ]
+  },
+  {
+    "name": "Arrow",
+    "category": "weapons",
+    "description": "Ammo for bows.",
+    "resultImage": "images/arrow.png",
+    "grid": [
+      "",
+      "images/flint.png",
+      "",
+      "",
+      "images/stick.png",
+      "",
+      "",
+      "images/feather.png",
+      ""
+    ]
+  },
+  {
+    "name": "Fishing Rod",
+    "category": "tools",
+    "description": "Catch fish and treasure.",
+    "resultImage": "images/fishing_rod.png",
+    "grid": [
+      "",
+      "",
+      "images/stick.png",
+      "",
+      "images/stick.png",
+      "images/string.png",
+      "images/stick.png",
+      "",
+      "images/string.png"
+    ]
+  },
+  {
+    "name": "Blast Furnace",
+    "category": "utility",
+    "description": "Smelts ores faster.",
+    "resultImage": "images/blast_furnace.png",
+    "grid": [
+      "images/iron_ingot.png",
+      "images/furnace.png",
+      "images/iron_ingot.png",
+      "images/smooth_stone.png",
+      "images/furnace.png",
+      "images/smooth_stone.png",
+      "images/smooth_stone.png",
+      "images/smooth_stone.png",
+      "images/smooth_stone.png"
+    ]
+  },
+  {
+    "name": "Brewing Stand",
+    "category": "utility",
+    "description": "Used for brewing potions.",
+    "resultImage": "images/brewing_stand.png",
+    "grid": [
+      "",
+      "images/blaze_rod.png",
+      "",
+      "images/cobblestone.png",
+      "images/cobblestone.png",
+      "images/cobblestone.png",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "Ender Chest",
+    "category": "blocks",
+    "description": "Stores items across dimensions.",
+    "resultImage": "images/ender_chest.png",
+    "grid": [
+      "images/obsidian.png",
+      "images/obsidian.png",
+      "images/obsidian.png",
+      "images/obsidian.png",
+      "images/eye_of_ender.png",
+      "images/obsidian.png",
+      "images/obsidian.png",
+      "images/obsidian.png",
+      "images/obsidian.png"
+    ]
+  },
+  {
+    "name": "Diamond Helmet",
+    "category": "armor",
+    "description": "Strong head protection.",
+    "resultImage": "images/diamond_helmet.png",
+    "grid": [
+      "images/diamond.png",
+      "images/diamond.png",
+      "images/diamond.png",
+      "images/diamond.png",
+      "",
+      "images/diamond.png",
+      "",
+      "",
+      ""
+    ]
+  },
+  {
+    "name": "Diamond Chestplate",
+    "category": "armor",
+    "description": "Strong body armor.",
+    "resultImage": "images/diamond_chestplate.png",
+    "grid": [
+      "images/diamond.png",
+      "",
+      "images/diamond.png",
+      "images/diamond.png",
+      "images/diamond.png",
+      "images/diamond.png",
+      "images/diamond.png",
+      "images/diamond.png",
+      "images/diamond.png"
+    ]
+  },
+  {
+    "name": "Diamond Leggings",
+    "category": "armor",
+    "description": "Strong leg armor.",
+    "resultImage": "images/diamond_leggings.png",
+    "grid": [
+      "images/diamond.png",
+      "images/diamond.png",
+      "images/diamond.png",
+      "images/diamond.png",
+      "",
+      "images/diamond.png",
+      "images/diamond.png",
+      "",
+      "images/diamond.png"
+    ]
+  },
+  {
+    "name": "Diamond Boots",
+    "category": "armor",
+    "description": "Strong foot protection.",
+    "resultImage": "images/diamond_boots.png",
+    "grid": [
+      "",
+      "",
+      "",
+      "images/diamond.png",
+      "",
+      "images/diamond.png",
+      "images/diamond.png",
+      "",
+      "images/diamond.png"
+    ]
+  }
+]
